@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Thaylane 💖</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+/* ========================= */
+/* RESET */
+/* ========================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+
+  font-family:'Poppins',sans-serif;
+
+  background:#090909;
+
+  color:white;
+
+  overflow-x:hidden;
+
+  position:relative;
+
+}
+
+/* ========================= */
+/* FUNDO */
+/* ========================= */
+
+body::before{
+
+  content:'';
+
+  position:fixed;
+
+  inset:0;
+
+  background:
+  radial-gradient(circle at top,#ff4d9d33,transparent 35%),
+  radial-gradient(circle at bottom,#7d3cff33,transparent 35%),
+  #090909;
+
+  z-index:-5;
+
+}
+
+/* ========================= */
+/* SENHA */
+/* ========================= */
+
+#love-password-screen{
+
+  position:fixed;
+
+  inset:0;
+
+  background:
+  radial-gradient(circle at top,#ff4d9d22,transparent 40%),
+  radial-gradient(circle at bottom,#7d3cff22,transparent 40%),
+  #050505;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  z-index:999999;
+
+  transition:1.5s;
+
+}
+
+.password-box{
+
+  width:90%;
+
+  max-width:430px;
+
+  padding:45px 30px;
+
+  border-radius:35px;
+
+  background:rgba(255,255,255,.05);
+
+  backdrop-filter:blur(18px);
+
+  border:
+  1px solid rgba(255,255,255,.08);
+
+  text-align:center;
+
+  box-shadow:
+  0 0 40px rgba(255,77,157,.15);
+
+}
+
+.password-box h1{
+
+  font-size:4rem;
+
+  margin-bottom:15px;
+
+}
+
+.password-box h2{
+
+  font-size:1.5rem;
+
+  line-height:1.6;
+
+  margin-bottom:10px;
+
+  color:#ffffff;
+
+  font-family:'Great Vibes',cursive;
+
+}
+
+.password-box p{
+
+  color:#d6d6d6;
+
+  margin-bottom:30px;
+
+  line-height:1.7;
+
+  font-size:.95rem;
+
+}
+
+.password-box input{
+
+  width:100%;
+
+  padding:18px;
+
+  border:none;
+
+  outline:none;
+
+  border-radius:20px;
+
+  background:rgba(255,255,255,.08);
+
+  color:white;
+
+  font-size:1.2rem;
+
+  text-align:center;
+
+  letter-spacing:4px;
+
+  margin-bottom:20px;
+
+}
+
+.password-box input::placeholder{
+
+  color:#bdbdbd;
+
+}
+
+.password-box button{
+
+  width:100%;
+
+  padding:16px;
+
+  border:none;
+
+  border-radius:20px;
+
+  background:
+  linear-gradient(45deg,#ff4d9d,#7d3cff);
+
+  color:white;
+
+  font-size:1rem;
+
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:.4s;
+
+}
+
+.password-box button:hover{
+
+  transform:scale(1.03);
+
+}
+
+#senhaErro{
+
+  margin-top:15px;
+
+  color:#ff7aa2;
+
+  min-height:20px;
+
+}
+
+/* ========================= */
+/* LOADING */
+/* ========================= */
+
+#loading-screen{
+
+  position:fixed;
+
+  inset:0;
+
+  background:#050505;
+
+  display:none;
+
+  justify-content:center;
+
+  align-items:center;
+
+  flex-direction:column;
+
+  z-index:99999;
+
+}
+
+.loader-heart{
+
+  font-size:5rem;
+
+  color:#ff4d9d;
+
+  animation:pulse 1.5s infinite;
+
+}
+
+@keyframes pulse{
+
+  0%,100%{
+    transform:scale(1);
+  }
+
+  50%{
+    transform:scale(1.2);
+  }
+
+}
+
+/* ========================= */
+/* HERO */
+/* ========================= */
+
+.hero{
+
+  min-height:100vh;
+
+  display:flex;
+
+  flex-direction:column;
+
+  justify-content:center;
+
+  align-items:center;
+
+  text-align:center;
+
+  padding:30px 20px;
+
+}
+
+.hero img{
+
+  width:260px;
+
+  height:260px;
+
+  object-fit:cover;
+
+  border-radius:30px;
+
+  border:3px solid rgba(255,255,255,.1);
+
+  animation:
+  flutuar 4s ease-in-out infinite,
+  glow 3s ease-in-out infinite;
+
+}
+
+@keyframes glow{
+
+  0%,100%{
+
+    box-shadow:
+    0 0 25px rgba(255,77,157,.4),
+    0 0 80px rgba(125,60,255,.2);
+
+  }
+
+  50%{
+
+    box-shadow:
+    0 0 45px rgba(255,77,157,.9),
+    0 0 120px rgba(125,60,255,.5);
+
+  }
+
+}
+
+@keyframes flutuar{
+
+  0%,100%{
+    transform:translateY(0px);
+  }
+
+  50%{
+    transform:translateY(-12px);
+  }
+
+}
+
+.title{
+
+  font-family:'Great Vibes',cursive;
+
+  font-size:5rem;
+
+  margin-top:30px;
+
+  color:#ffd6e8;
+
+}
+
+.subtitle{
+
+  max-width:700px;
+
+  margin-top:20px;
+
+  line-height:1.8;
+
+  color:#d8d8d8;
+
+}
+
+/* ========================= */
+/* BOTÃO */
+/* ========================= */
+
+.btn{
+
+  margin-top:35px;
+
+  padding:16px 38px;
+
+  border:none;
+
+  border-radius:50px;
+
+  background:
+  linear-gradient(45deg,#ff4d9d,#7d3cff);
+
+  color:white;
+
+  font-size:1rem;
+
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:.4s;
+
+}
+
+.btn:hover{
+
+  transform:scale(1.05);
+
+}
+
+/* ========================= */
+/* SEÇÕES */
+/* ========================= */
+
+section{
+  padding:100px 20px;
+}
+
+.section-title{
+
+  text-align:center;
+
+  font-size:3rem;
+
+  margin-bottom:60px;
+
+  font-family:'Great Vibes',cursive;
+
+  color:#ffd6e8;
+
+}
+
+/* ========================= */
+/* CARTA */
+/* ========================= */
+
+#carta{
+
+  display:none;
+
+  opacity:0;
+
+  transform:translateY(40px);
+
+  transition:1.2s;
+
+}
+
+.love-letter{
+
+  max-width:900px;
+
+  margin:auto;
+
+  background:rgba(255,255,255,.05);
+
+  backdrop-filter:blur(10px);
+
+  padding:40px;
+
+  border-radius:30px;
+
+  line-height:2;
+
+  color:#ececec;
+
+}
+
+/* ========================= */
+/* GALERIA */
+/* ========================= */
+
+.gallery{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(280px,1fr));
+
+  gap:25px;
+
+  max-width:1200px;
+
+  margin:auto;
+
+}
+
+.gallery img,
+.gallery video{
+
+  width:100%;
+
+  height:450px;
+
+  object-fit:cover;
+
+  border-radius:25px;
+
+  transition:1.8s ease;
+
+  background:#000;
+
+}
+
+.foto-blur{
+
+  filter:blur(18px) brightness(.6);
+
+  transform:scale(1.08);
+
+}
+
+.foto-revelada{
+
+  filter:blur(0px) brightness(1);
+
+  transform:scale(1);
+
+}
+
+/* ========================= */
+/* CONTADOR */
+/* ========================= */
+
+.counter{
+
+  text-align:center;
+
+  font-size:2rem;
+
+  line-height:2;
+
+}
+
+/* ========================= */
+/* PLAYER */
+/* ========================= */
+
+.music-player{
+
+  max-width:500px;
+
+  margin:60px auto 0;
+
+  background:rgba(255,255,255,.05);
+
+  padding:30px;
+
+  border-radius:30px;
+
+}
+
+audio{
+  width:100%;
+}
+
+/* ========================= */
+/* FINAL */
+/* ========================= */
+
+.final{
+
+  min-height:100vh;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  flex-direction:column;
+
+  text-align:center;
+
+  padding:80px 20px;
+
+}
+
+.final h1{
+
+  font-size:5rem;
+
+  font-family:'Great Vibes',cursive;
+
+  color:#ffd6e8;
+
+  margin-bottom:30px;
+
+}
+
+.final p{
+
+  max-width:800px;
+
+  line-height:2;
+
+}
+
+/* ========================= */
+/* CORAÇÕES */
+/* ========================= */
+
+.heart{
+
+  position:fixed;
+
+  z-index:999;
+
+  animation:heartUp 6s linear infinite;
+
+  pointer-events:none;
+
+}
+
+@keyframes heartUp{
+
+  0%{
+
+    transform:
+    translateY(100vh)
+    scale(0);
+
+    opacity:0;
+
+  }
+
+  100%{
+
+    transform:
+    translateY(-15vh)
+    scale(1.6);
+
+    opacity:0;
+
+  }
+
+}
+
+/* ========================= */
+/* CRÉDITOS */
+/* ========================= */
+
+.creditos{
+
+  width:100%;
+
+  padding:35px 20px;
+
+  text-align:center;
+
+  background:rgba(255,255,255,.03);
+
+  border-top:
+  1px solid rgba(255,255,255,.08);
+
+  backdrop-filter:blur(10px);
+
+  color:#d8d8d8;
+
+  line-height:2;
+
+  font-size:.95rem;
+
+}
+
+.creditos span{
+
+  color:#ff9ac7;
+
+  font-family:'Great Vibes',cursive;
+
+  font-size:1.8rem;
+
+  letter-spacing:1px;
+
+}
+
+/* ========================= */
+/* RESPONSIVO */
+/* ========================= */
+
+@media(max-width:768px){
+
+  .title{
+    font-size:3rem;
+  }
+
+  .hero img{
+    width:200px;
+    height:200px;
+  }
+
+  .gallery{
+    grid-template-columns:1fr;
+  }
+
+  .gallery img,
+  .gallery video{
+    height:340px;
+  }
+
+  .section-title{
+    font-size:2.2rem;
+  }
+
+  .final h1{
+    font-size:3rem;
+  }
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- SENHA -->
+
+<div id="love-password-screen">
+
+  <div class="password-box">
+
+    <h1>💖</h1>
+
+    <h2>
+
+      A data que tudo começou...
+
+    </h2>
+
+    <p>
+
+      Digite o dia em que nossas vidas se encontraram ✨
+
+    </p>
+
+    <input
+    type="password"
+    id="lovePassword"
+    placeholder="••.••.••">
+
+    <button onclick="verificarSenha()">
+
+      Entrar no Nosso Mundo ✨
+
+    </button>
+
+    <div id="senhaErro"></div>
+
+  </div>
+
+</div>
+
+<!-- LOADING -->
+
+<div id="loading-screen">
+
+  <div class="loader-heart">❤</div>
+
+  <h1 style="margin-top:20px;">
+
+    Carregando nossa história... 💖
+
+  </h1>
+
+</div>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<img
+src="foto1.jpg"
+alt="Casal">
+
+<h1 class="title">
+
+Thaylane 💖
+
+</h1>
+
+<p class="subtitle">
+
+Desde o dia em que você entrou na minha vida,
+tudo ganhou mais sentido,
+mais cor e mais amor.
+
+</p>
+
+<button class="btn" onclick="abrirMundo()">
+
+Abrir Nosso Mundo ✨
+
+</button>
+
+</section>
+
+<!-- CARTA -->
+
+<section id="carta">
+
+<h2 class="section-title">
+
+Uma Carta Para Você 💌
+
+</h2>
+
+<div class="love-letter" id="typing-text"></div>
+
+</section>
+
+<!-- GALERIA -->
+
+<section id="galeria">
+
+<h2 class="section-title">
+
+Nossos Momentos 📸
+
+</h2>
+
+<div class="gallery">
+
+<img class="foto-blur" src="foto1.jpg">
+
+<img class="foto-blur" src="foto2.jpg">
+
+<video class="foto-blur" autoplay muted loop playsinline>
+
+<source src="video1.mp4" type="video/mp4">
+
+</video>
+
+<video class="foto-blur" autoplay muted loop playsinline>
+
+<source src="video2.mp4" type="video/mp4">
+
+</video>
+
+</div>
+
+</section>
+
+<!-- CONTADOR -->
+
+<section>
+
+<h2 class="section-title">
+
+Nosso Tempo Juntos ⏳
+
+</h2>
+
+<div class="counter" id="contador"></div>
+
+<div class="music-player">
+
+<h3 style="text-align:center;margin-bottom:20px;">
+
+Toque Dez — Diga Sim 🎵
+
+</h3>
+
+<audio controls autoplay loop>
+
+<source src="musica.mp3..mp3" type="audio/mp3">
+
+</audio>
+
+</div>
+
+</section>
+
+<!-- FINAL -->
+
+<section class="final">
+
+<h1>
+
+Eu Amo Você ❤️
+
+</h1>
+
+<p>
+
+Você transformou momentos simples em memórias inesquecíveis.
+E se existir algo mais bonito que amar…
+é amar você.
+
+</p>
+
+</section>
+
+<!-- CRÉDITOS -->
+
+<footer class="creditos">
+
+  Feito por amor para o meu grande amor ❤️<br>
+
+  <span>Ass: Brenno Lisboa</span>
+
+</footer>
+
+<script>
+
+/* ========================= */
+/* SENHA */
+/* ========================= */
+
+function verificarSenha(){
+
+  const senha =
+  document.getElementById('lovePassword').value;
+
+  const tela =
+  document.getElementById('love-password-screen');
+
+  const erro =
+  document.getElementById('senhaErro');
+
+  if(senha === '30.04.26'){
+
+    document.getElementById('loading-screen')
+    .style.display = 'flex';
+
+    tela.style.opacity = '0';
+
+    setTimeout(()=>{
+
+      tela.style.display = 'none';
+
+    },1500);
+
+    setTimeout(()=>{
+
+      document.getElementById('loading-screen')
+      .style.display = 'none';
+
+    },3500);
+
+  }
+
+  else{
+
+    erro.innerHTML =
+    'Essa não foi a data que mudou nossas vidas... 💔';
+
+  }
+
+}
+
+/* ENTER */
+
+document
+.getElementById('lovePassword')
+
+.addEventListener('keypress',(e)=>{
+
+  if(e.key === 'Enter'){
+
+    verificarSenha();
+
+  }
+
+});
+
+/* CORAÇÕES */
+
+function criarCoracao(){
+
+  const heart =
+  document.createElement('div');
+
+  heart.className = 'heart';
+
+  heart.innerHTML = '❤';
+
+  heart.style.left =
+  Math.random()*100 + 'vw';
+
+  heart.style.fontSize =
+  (Math.random()*35 + 15) + 'px';
+
+  heart.style.color =
+  ['#ff4d9d','#ff66cc','#ff85e0','#d966ff']
+  [Math.floor(Math.random()*4)];
+
+  document.body.appendChild(heart);
+
+  setTimeout(()=>{
+    heart.remove();
+  },7000);
+
+}
+
+setInterval(criarCoracao,120);
+
+/* TEXTO */
+
+const texto = `
+Thay, eu nunca imaginei que alguém conseguiria mudar tanto a minha vida.
+
+Você trouxe felicidade para os meus dias,
+calmaria para o meu coração
+e um amor impossível de explicar.
+
+Porque em todas as vidas possíveis…
+eu escolheria você novamente ❤️
+`;
+
+let i = 0;
+
+function digitarTexto(){
+
+  const el =
+  document.getElementById('typing-text');
+
+  if(i < texto.length){
+
+    el.innerHTML += texto.charAt(i);
+
+    i++;
+
+    setTimeout(digitarTexto,35);
+
+  }
+
+}
+
+/* REVELAR */
+
+function revelarFotos(){
+
+  const itens =
+  document.querySelectorAll('.foto-blur');
+
+  itens.forEach((item,index)=>{
+
+    setTimeout(()=>{
+
+      item.classList.add('foto-revelada');
+
+    },index * 500);
+
+  });
+
+}
+
+/* CONTADOR */
+
+function atualizarContador(){
+
+  const inicio =
+  new Date('2026-04-30T00:00:00');
+
+  const agora = new Date();
+
+  const diferenca = agora - inicio;
+
+  const dias =
+  Math.floor(diferenca / (1000*60*60*24));
+
+  const horas =
+  Math.floor((diferenca / (1000*60*60)) % 24);
+
+  const minutos =
+  Math.floor((diferenca / (1000*60)) % 60);
+
+  const segundos =
+  Math.floor((diferenca / 1000) % 60);
+
+  document.getElementById('contador')
+  .innerHTML =
+
+  `${dias} dias,
+   ${horas} horas,
+   ${minutos} minutos e
+   ${segundos} segundos ❤️`;
+
+}
+
+setInterval(atualizarContador,1000);
+
+atualizarContador();
+
+/* ABRIR MUNDO */
+
+function abrirMundo(){
+
+  revelarFotos();
+
+  const carta =
+  document.getElementById('carta');
+
+  carta.style.display = 'block';
+
+  setTimeout(()=>{
+
+    carta.style.opacity = '1';
+
+    carta.style.transform =
+    'translateY(0px)';
+
+    digitarTexto();
+
+    carta.scrollIntoView({
+      behavior:'smooth'
+    });
+
+  },200);
+
+}
+
+</script>
+
+</body>
+</html>
